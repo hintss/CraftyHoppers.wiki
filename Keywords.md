@@ -1,0 +1,3 @@
+Keywords are lists of items that are written into the plugin, to allow you to write sorting filters without having to specify every single item.
+
+Currently, the only implemented keyword is `smelt` or `smeltable`, which will allow through every item that you can smelt in a furnace. This list is dynamically generated when the plugin is loaded, so if any other plugins/mods add smelting recipes, then this will still work for them. I wouldn't recommend you use this to pass everything in to furnaces, since it'll let things like logs and cobble through, but it works as a final filter to make sure non-smeltable things don't make it into the furnaces.
