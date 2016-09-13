@@ -4,7 +4,7 @@ An item may be specified in any of the following ways:
 * a numeric item ID
 * a numeric item id, then a damage value, separated by a colon
 * a bukkit API [material enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name
-* a keyword
+* a [keyword](https://github.com/hintss/CraftyHoppers/wiki/Keywords)
 
 If 3 lines is not enough space for you to put down all the items you want that hopper to filter, you can add more `[sort]` signs to it.
 
